@@ -11,6 +11,7 @@ The primary goal of this project is to showcase my android programming skills. T
 - [x] Make a library module using kotlin syntax with utilizing lruCache, retrofit, rxjava and manual dependency injection
 - [x] The lib has an abstract repository i.e. `PinDownloader` which has a function called download which returns a generic observable. A generic version of `CacheDataSource` and `RemoteDataSource` is injected manually.
 - [x] An implementation of `PinDownloader `i.e. `BitmapPinDownloader `which downloads bitmap.
+- [ ] Change the Observable return type to Flowable so that it supports back pressure.
 - [ ] Add json implementation of `PinDownloader` as well as pojo converter with gson
 - [ ] Replace manual dependency injection to Dagger2
 - [ ] Add unit testing to test different test scenarios 
