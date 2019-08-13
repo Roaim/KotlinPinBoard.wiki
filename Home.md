@@ -13,12 +13,14 @@ The primary goal of this project is to showcase my android programming skills. T
 - [x] An implementation of `PinDownloader `i.e. `BitmapPinDownloader `which downloads bitmap.
 - [ ] ~~Change the Observable return type to Flowable so that it supports back pressure.~~
 - [x] Replace RxJava concurrency with `Coroutine`
-- [ ] Add json implementation of `PinDownloader` as well as pojo converter with gson
+- [x] Add json implementation of `PinDownloader` as well as pojo converter with gson
 - [ ] Replace manual dependency injection to Dagger2
 - [x] Add unit testing for the library to test different test scenarios 
 - [ ] Publish the library to Jitpack.io
-- [ ] Make a sample app using MVVM architecture.
-- [ ] The `ViewModels `will subscribe to the `RxObservable` returned by the repositories injected and return an immutable version of `LiveData`
-- [ ] Make `AndroidDatabinding` directly observe the `LiveData`s returned by the viewmodels
+- [x] Make a sample app using MVVM architecture.
+- [x] The `ViewModels `will subscribe to the `LiveData` returned by the injected repositories and return an immutable version of `LiveData`
+- [x] Make `AndroidDatabinding` directly observe the `LiveData`s returned by the viewmodels
+- [x] Integrate Pagination by Paging library
+- [x] Integrate Navigation Component
 - [ ] Add LocalUnitTests, IntegrationTests and UITests
 
